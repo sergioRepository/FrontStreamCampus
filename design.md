@@ -1,4 +1,4 @@
-# 🎞️ DESIGN.md — «NEONTV»
+# 🎞️ DESIGN.md — «StreamCampus»
 
 > Una plataforma de video que se siente como una sala de cine a medianoche: oscura, cálida, con letreros de neón que se encienden cuando interactúas.
 
@@ -196,7 +196,7 @@ Tarjeta apilada (efecto de 3 cartas desfasadas) con violeta y contador "12 video
 ### Desktop (≥ 1024 px)
 ```
 ┌──────────────────────────────────────────────────────┐
-│ ☰  NEONTV      [ 🔍 Buscar películas de tu mente ]  ⬆ Subir  👤 │  ← Header 64px
+│ ☰  StreamCampus      [ 🔍 Buscar películas de tu mente ]  ⬆ Subir  👤 │  ← Header 64px
 ├────────┬─────────────────────────────────────────────┤
 │ Inicio │  [Todo] [Música] [Juegos] [Cocina] ...      │
 │ Canales│  ┌────┐ ┌────┐ ┌────┐ ┌────┐                │

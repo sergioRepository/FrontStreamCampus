@@ -19,7 +19,7 @@ export function Layout() {
     <div className="min-h-screen">
       <header className="sticky top-0 z-30 flex h-16 items-center justify-between gap-4 border-b border-line bg-cinema/90 px-4 backdrop-blur">
         <Link to="/" className="font-display text-2xl font-bold tracking-tight">
-          <span className="bg-signature bg-clip-text text-transparent">NEONTV</span>
+          <span className="bg-signature bg-clip-text text-transparent">StreamCampus</span>
         </Link>
         <div className="flex items-center gap-3">
           <Link to="/subir" className={buttonClass('signature', 'md', 'hidden sm:inline-flex')}>
